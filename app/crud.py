@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
 
 from . import models
-from .schemas import DataRecordCreate
+from schemas import DataRecordCreate
 
 
 def create_record(

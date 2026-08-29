@@ -1,10 +1,10 @@
 from fastapi import FastAPI, Depends
 from sqlalchemy.orm import Session
 
-from .database import engine, Base, get_db
+from database import engine, Base, get_db
 from . import models
-from .schemas import DataRecordCreate
-from .crud import create_record
+from schemas import DataRecordCreate
+from crud import create_record
 
 
 Base.metadata.create_all(bind=engine)
