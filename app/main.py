@@ -2,7 +2,7 @@ from fastapi import FastAPI, Depends
 from sqlalchemy.orm import Session
 
 from database import engine, Base, get_db
-from . import models
+#from import models
 from schemas import DataRecordCreate
 from crud import create_record
 
